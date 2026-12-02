@@ -1,4 +1,4 @@
-/dts-v1/;  // $BR/dtc -@ -O dtb gpio_overlay.dts -o t.dtbo
+/dts-v1/;  // $BR/dtc -@ -O dtb devicetree_overlay.dts -o devicetree_overlay.dtbo
 /plugin/;
 / {
   fragment@0 {
